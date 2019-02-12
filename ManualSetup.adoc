@@ -1,0 +1,34 @@
+Manual Setup
+============
+
+Should the automatic setup fail, you can still install LiveSplit and the required components manually.
+
+== 1. Download LiveSplit
+You can download the application from here: http://livesplit.org/downloads/.
+
+After the archive is downloaded extract it to a location of your choice.
+
+== 2. Install the Websocket component
+The Overwolf Overlay talks to LiveSplit via websockets. To do this you need to add the LiveSplit Websocket component to LiveSplit. This component will start a server within LiveSplit.
+
+- Download the latest release from https://github.com/Xenira/LiveSplit-Websocket/releases
+- Find your LiveSplit installation directory
+- Place the content of the zip file into the 'Components' folder.
+
+== 3. Activate the component
+To make use of the newly installed component you need to add it to your layout:
+
+- Right click the LiveSplit window.
+- Select `Edit Layout...`
+- Click the `+` Button and select `Control` > `LiveSplit Websocket`
+- Click `OK`
+
+TIP: Don't forget to save the Layout when exiting LiveSplit.
+
+== 4. On each startup
+For security reasons the Websocket Server will only start when told so. To start the server `Right click` the LiveSplit window and select `Control` > `Start Server (WS)`.
+
+Now the Server is running and you are ready to use the Overwolf overlay.
+
+.Firewall
+NOTE: Windows might ask you for firewall clearence. Even when the connection is only local you need to grant permissions.
